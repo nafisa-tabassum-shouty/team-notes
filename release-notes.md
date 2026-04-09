@@ -12,9 +12,14 @@ All notable changes to the project will be documented in this file.
 - **UI:** Fixed a UI layout bug where the sidebar wouldn't correctly collapse on mobile screens.
 - **Database:** Resolved slow querying issues in the data ingestion pipeline by introducing JSONB columns for flexible data structure.
 
+### 🔒 Security Checks
+- **Auth:** Added multi-factor authentication (MFA) support for all users.
+- **Vulnerabilities:** Patched three critical vulnerabilities related to outdated npm packages.
+
 ### 🛠️ Maintenance & Chores
-- **Dependencies:** Upgraded core framework dependencies for improved performance.
+- **Dependencies:** Updated React and related packages to the latest stable versions.
 - **Codebase:** Refactored backend service architecture to handle missing data metrics correctly.
+- **Docs:** Completely rewrote the setup guide and architecture documents.
 
 ---
 
