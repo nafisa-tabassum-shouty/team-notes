@@ -16,9 +16,14 @@ All notable changes to the project will be documented in this file.
 - **Auth:** Added multi-factor authentication (MFA) support for all users.
 - **Vulnerabilities:** Patched three critical vulnerabilities related to outdated npm packages.
 
+### 🔒 Security
+- **Auth:** Added multi-factor authentication (MFA) support for admin accounts.
+- **Vulnerabilities:** Patched three critical vulnerabilities related to outdated npm packages.
+
 ### 🛠️ Maintenance & Chores
 - **Dependencies:** Updated React and related packages to the latest stable versions.
 - **Codebase:** Refactored backend service architecture to handle missing data metrics correctly.
+- **CI/CD:** Added automated GitHub Actions workflow for linting and running automated tests.
 - **Docs:** Completely rewrote the setup guide and architecture documents.
 
 ---
